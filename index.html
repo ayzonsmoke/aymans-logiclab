@@ -30,7 +30,7 @@ const icon=(d,size=18)=>'<svg aria-hidden="true" width="'+size+'" height="'+size
 const book='M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15'
 const grid='M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'
 const bulb='M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM9 20h6m-5 3h4M12 17v-6L9 8m3 3 3-3'
-;[grid,'M9 3h6m-5 0v7L3 20q0 1 2 1h14q2 0 2-1l-7-10V3M7 15h10',book].forEach((d,i)=>document.querySelectorAll('nav button')[i].insertAdjacentHTML('afterbegin',icon(d)))
+;[grid,'M9 3h6m-5 0v7L3 20q0 1 2 1h14q2 0 2-1l-7-10V3M7 15h10',book].forEach((d,i)=>document.querySelectorAll('#missions,#lab,#guide')[i].insertAdjacentHTML('afterbegin',icon(d)))
 
 // Pixel-art harbour. The light and reflection follow the live output.
 function harbour(lit){
@@ -453,7 +453,7 @@ function openBuild(i){
  main.innerHTML=`<div class="line title"><div><div class="tag">${task?'Mission '+(10+i)+' · '+chapters[Math.floor(i/6)]:'Sandbox · Free build'}</div><h1>${task?task.title:'Circuit workshop'}</h1></div><button class="map" onclick="openMap()">${icon(grid)} Missions</button></div>
  <div class="workspace"><section class="panel editor"><div id="tray"></div><div id="tools"></div><div id="viewport"><div id="paper"><div id="stage"></div></div></div><div id="status"></div></section><section class="panel coach"></section></div><div id="results"></div>`
  $('#missions').className='';$('#build').className=task?'active':'';$('#lab').className=task?'':'active'
- paint();fitBoard();window.scrollTo(0,0)
+ fitBoard();window.scrollTo(0,0)
 }
 function fitBoard(){
  zoom=Math.min(1,Math.max(.48,($('#viewport').clientWidth-4)/boardSize()[0]));paint()
@@ -559,6 +559,7 @@ function paint(){
  let status=pending?'Selected '+symbol(get(pending.id))+' '+pinName(get(pending.id),pending.p)+'. Tap '+(pending.p<0?'a left input.':'a right output.'):node?symbol(node)+' · '+(gates[node.type]?.[1]||(node.type==='Lamp'?'Reads a bit from its left pin.':'Tap ON or OFF to change the bit.')):'Tap a right pin, then a left pin. Drag parts to move them.'
  $('#status').innerHTML='<span>'+status+'</span>'+(pending?'<button onclick="cancelPin()">Cancel</button>':node?'<button onclick="removePart('+node.id+')">Remove</button>':'<span class="tiny">'+(volatile?'Storage unavailable':'Autosave on')+'</span>')
  guidePanel(t);resultPanel()
+ $('#paper .empty')?.remove()
  if(!nodes.length)$('#paper').insertAdjacentHTML('beforeend','<div class="empty">'+icon('M2 7h8v10h12M2 4v6m20 4v6',34)+'<h3>Your board is empty</h3>Choose + Switch to begin</div>')
  if(focusCode||focusName){
  let restore=[...main.querySelectorAll('button')].find(b=>!b.disabled&&(focusName?b.getAttribute('aria-label')===focusName:b.getAttribute('onclick')===focusCode))
@@ -626,6 +627,7 @@ function openMap(){
 function resume(){
  let i=course.findIndex((_,i)=>!saved[i+9]);openBuild(i<0?0:i)
 }
+$('#build').insertAdjacentHTML('afterbegin',icon('M2 7h8v10h12M2 4v6m20 4v6'))
 $('#build').onclick=resume
 $('#missions').onclick=openMap
 $('#lab').onclick=()=>openBuild(-1)
