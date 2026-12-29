@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Open Ayman’s LogicLab circuit builder">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".55"><stop stop-color="#081326"/><stop offset="1" stop-color="#182844"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#ffca61" stop-opacity=".28"/><stop offset="1" stop-color="#ffbd4e" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.5" fill="#6886bb" opacity=".25"/></pattern>
+ <path id="route" d="M678 99H732Q748 99 748 115V132Q748 148 764 148H802 M678 241H732Q748 241 748 225V208Q748 192 764 192H802 M948 170H1060"/>
+</defs>
+<rect width="1200" height="340" rx="25" fill="url(#bg)"/><rect x="480" width="720" height="340" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="bold" fill="#eef6ff">
+ <text x="56" y="67" font-size="20" letter-spacing="6" fill="#96b8dc">AYMAN’S</text>
+ <text x="52" y="149" font-size="84" letter-spacing="-4">Logic<tspan fill="#62f4cf">Lab</tspan></text>
+ <text x="56" y="194" font-size="24" fill="#c2d5ed" font-weight="normal">45 missions from bits to arithmetic</text>
+ <rect x="56" y="234" width="340" height="64" rx="14" fill="#62f4cf"/>
+ <text x="81" y="275" font-size="25" fill="#082338">Build your first circuit</text><path d="M341 266h28m-12-12 12 12-12 12" fill="none" stroke="#082338" stroke-width="4" stroke-linecap="round"/>
+ <g stroke="#62f4cf" fill="none"><use href="#route" stroke-width="15" opacity=".09"/><use href="#route" stroke-width="5"/><use href="#route" stroke="white" stroke-width="3" stroke-dasharray="5 25"><animate attributeName="stroke-dashoffset" from="60" to="0" dur="1.7s" repeatCount="indefinite"/></use></g>
+ <g stroke="#62f4cf" stroke-width="3" fill="#123b41"><rect x="544" y="54" width="134" height="90" rx="18"/><rect x="544" y="196" width="134" height="90" rx="18"/></g>
+ <g text-anchor="middle" font-size="24"><text x="574" y="108">A</text><text x="574" y="250">B</text>
+ <g fill="#62f4cf"><rect x="596" y="78" width="66" height="42" rx="12"/><rect x="596" y="220" width="66" height="42" rx="12"/></g>
+ <g fill="#0b2c34"><text x="629" y="108">1</text><text x="629" y="250">1</text></g>
+ <path d="M802 104h80a66 66 0 0 1 0 132h-80z" fill="#382b61" stroke="#af92ff" stroke-width="4"/>
+ <text x="870" y="180" font-size="30">AND</text>
+ <circle cx="1090" cy="170" r="110" fill="url(#light)"/>
+ <g stroke="#ffdb86" stroke-width="6" stroke-linecap="round"><circle cx="1090" cy="170" r="37" fill="#ffd678"/><path d="M1090 116v-16m0 124v16m54-70h16m-32-38 12-12m-12 88 12 12m-88-88-12-12m12 88-12 12"/></g>
+ <text x="1090" y="180" fill="#533515" font-size="32">1</text></g>
+</g></svg>

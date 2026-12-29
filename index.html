@@ -6,9 +6,23 @@
 @media(max-width:900px){.layout{grid-template-columns:1fr}.lesson{gap:14px}nav{gap:4px}.brand{margin-right:auto}.progress{margin-left:0}.circuit{min-height:125px}.title{margin:22px 0 17px}}
 @media(max-width:620px){nav{height:auto;flex-wrap:wrap;padding-block:14px;justify-content:space-between}.progress{order:-1}.brand{order:-2;width:65%;font-size:21px}nav button{font-size:13px;gap:5px;padding:8px 6px}.title{margin-top:11px}.map{padding:8px;font-size:12px}.map span{display:none}.board{padding:7px 5px 17px}.board .line{padding:0 10px;margin-bottom:6px}.unit{min-width:75px;padding:7px;font-size:13px}.lesson{padding:19px}.layout{gap:13px}.badge{top:9px;left:9px;font-size:10px}.foot{padding:12px 15px}.gate{padding:11px 3px;font-size:13px}.tag,.label{font-size:11px}.column{gap:12px}.lamp svg{width:34px;height:34px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><style>
+main.workshop{max-width:1510px;padding-inline:3%}.workspace{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,28vw,385px);gap:20px;align-items:start}
+#build{color:var(--mint)}.workshop .title{margin:22px 0}.workshop h1{font-size:34px}
+.editor{position:relative}.coach,.results{padding:22px}.coach{display:grid;gap:14px}.coach p,.next,.warning{font-size:15px;line-height:1.5}.concept{border-top:1px solid var(--edge);padding-top:14px}.tag+p{margin-top:6px}
+#tray,#tools,#status{display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding:14px;border-bottom:1px solid var(--edge)}#tray button,#tools button,#status button,.load{font-size:13px;padding:7px 10px;border-radius:7px}#tools{padding:6px 12px;background:#0f192b;gap:3px}#tools span{flex:1}#tools button{border:0;background:none;color:#b6c7df}#tools button:hover{color:white}button:disabled{opacity:.38;cursor:default}#status{font-size:14px;color:#cedbf0;min-height:64px;border-top:1px solid var(--edge);border-bottom:0}#status span:first-child{flex:1}
+.source{color:var(--mint);background:#153736}.sink{color:#ffda8f;background:#342c20}.chip{color:#d4c7ff;background:#292343}.suggest{outline:2px solid var(--mint);outline-offset:1px}
+#viewport{overflow:auto;max-height:65vh;min-height:340px;background:radial-gradient(#263752 1px,transparent 1.4px) center/18px 18px,#0a1425;display:grid;align-items:center;overscroll-behavior:contain}
+#paper{margin:auto;position:relative;overflow:hidden}#stage{position:absolute;transform-origin:0 0;user-select:none}#lines{position:absolute;width:100%;height:100%;pointer-events:none;fill:none}.outline{stroke:#081224;stroke-width:8}.trace{stroke:#6f98c9;stroke-width:3.5}.trace.unknown{stroke-dasharray:6 5}.trace.litWire{stroke:var(--mint);filter:drop-shadow(0 0 4px #57e9c466)}
+.part{width:112px;height:68px;border-radius:13px;position:absolute;display:flex;align-items:center;justify-content:center;flex-direction:column;background:linear-gradient(145deg,#352b5c,#211d41);box-shadow:inset 0 0 0 2px #856bcb,0 5px 0 #040d1b;touch-action:none;cursor:grab;color:#e0d6ff}
+.part.selected{outline:2px solid white;outline-offset:3px}.Switch{background:#153839;color:#8ff9de;box-shadow:inset 0 0 0 2px #3fa894,0 5px 0 #040d1b}.Lamp{background:#1b2b42;color:#cedef4;box-shadow:inset 0 0 0 2px #5d7595,0 5px 0 #040d1b}.Lamp.powered{color:#ffe399;background:#3d301b;box-shadow:inset 0 0 0 2px #ffc856,0 0 25px #ffc85640}.partName,.flip,.socket{border:0;background:none;padding:0}.partName{font:bold 15px/25px Consolas,monospace;cursor:grab}.flip{background:#081d26;padding:3px 11px;font:700 14px/19px monospace}.powered .flip{background:var(--mint);color:#092431}.reading,.shine{font:14px/22px monospace}.socket{position:absolute;width:32px;height:32px;border-radius:50%;display:grid;place-items:center}.left{left:-16px}.right{right:-16px}.socket:before{content:'';width:13px;height:13px;border:2px solid #aec5e4;background:#08162b;border-radius:50%}.right:before{background:#5e85b6}.linked:before{background:#7ca5d8}.high:before{background:var(--mint);border-color:#b9fff2}.socket:hover:before,.chosen:before,.aim:before{box-shadow:0 0 0 5px #69fce453;border-color:#66ffda}.chosen:before{outline:3px solid #ffd475;outline-offset:3px}
+.empty{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;color:#96aeca;gap:6px;pointer-events:none;font-size:14px}.empty h3{color:#dfebff}.empty svg{color:var(--mint)}.help{padding:0;text-align:left;color:var(--mint)}.next,.warning{background:#173537;color:#c0fff1;padding:13px;border-radius:10px}.warning{background:#392b20;color:#ffdb9f}.next .label{margin-bottom:4px;color:var(--mint)}.actions{display:grid;gap:9px}.results{margin-top:18px}.results>div{max-height:380px;overflow:auto;margin-top:12px}.results th{background:#152039;position:sticky;top:0;padding:4px 9px}.results td{padding:3px}.load{line-height:1}.chapter{margin:18px 0}.chapter summary{font-size:16px}.buildlink{color:var(--mint);font-size:14px}
+@media(max-width:1020px){nav{gap:4px}.brand{margin-right:auto}.workspace{grid-template-columns:1fr}.coach{gap:12px}.editor{width:100%;min-width:0}#viewport{min-height:265px}}
+@media(max-width:760px){nav{height:auto;flex-wrap:wrap;padding-block:12px;justify-content:space-between}.progress{order:-1;margin:0}.brand{order:-2;width:55%;font-size:20px}nav button{padding:7px 5px;font-size:13px;gap:4px}.workshop h1{font-size:26px}.workshop .title{margin:15px 0}.workshop .tag{letter-spacing:.7px}#tray{padding:10px;gap:6px}#tray button,#tools button{font-size:12px;padding:6px}#status{padding:10px;font-size:13px}#tools{padding:5px}#viewport{min-height:208px;max-height:52vh}.coach{padding:16px}.workspace{gap:12px}.empty{font-size:12px}.map svg{display:none}}
+@media(max-width:490px){nav button svg{display:none}.progress{font-size:12px}.workshop h1{font-size:23px}}
 </style>
 <header><nav><div class="brand"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#62f4cf" stroke-width="3"><rect x="6" y="6" width="28" height="28" rx="7"/><path d="M14 0v6m12-6v6M14 34v6m12-6v6M0 14h6m-6 12h6m28-12h6m-6 12h6M10 23h6v-8h8v8h6"/></svg><div><small>AYMAN’S</small>Logic<em>Lab</em></div></div>
-<button id="missions">Missions</button><button id="lab">Sandbox</button><button id="guide">Field guide</button><div class="progress"></div></nav></header>
+<button id="missions">Missions</button><button id="build">Build</button><button id="lab">Sandbox</button><button id="guide">Field guide</button><div class="progress"></div></nav></header>
 <main></main><dialog></dialog>
 <script>
 const $=s=>document.querySelector(s), main=$('main'),modal=$('dialog')
@@ -114,6 +128,7 @@ let saved={}
 try{saved=JSON.parse(localStorage.getItem('logic-v1'))||{}}catch{}
 let index,level,a,b,parts,step,passed,note,quiz,won
 function start(n){
+ building=false;main.className="";$("#build").className=""
  index=n;level=lessons[n]||sandbox;a=b=step=0;passed=quiz=won=false;note=''
  parts=level[1]=='??'?['OR','OR']:level[1]=='?'?[n<0?'AND':'OR']:[level[1]]
  modal.close();render();window.scrollTo(0,0)
@@ -154,7 +169,7 @@ function table(){
 }
 function lesson(){
  if(index<0)return '<h2>Truth table</h2><p>'+level[2]+'</p>'+table()+'<p>'+gates[parts[0]][1]+'</p><button onclick="openMap()">Explore missions</button>'
- if(quiz)return '<div class="tag">'+(won?'✓ Mission complete':'Quick check')+'</div><h2>'+level[5]+'</h2>'+(won?'':'<div class="answers">'+level[6].map((v,i)=>'<button onclick="answer('+i+')">'+v+'</button>').join('')+'</div>')+'<p role="status" class="'+(won?'good':'notice')+'">'+note+'</p>'+(won?'<button class="action bottom" onclick="'+(index===8?'openMap()':'start('+(index+1)+')')+'">'+(index===8?'Review missions':'Next mission →')+'</button>':'<button class="plain bottom" onclick="quiz=false;note=\'\';render()">← Back to experiment</button>')
+ if(quiz)return '<div class="tag">'+(won?'✓ Mission complete':'Quick check')+'</div><h2>'+level[5]+'</h2>'+(won?'':'<div class="answers">'+level[6].map((v,i)=>'<button onclick="answer('+i+')">'+v+'</button>').join('')+'</div>')+'<p role="status" class="'+(won?'good':'notice')+'">'+note+'</p>'+(won?'<button class="action bottom" onclick="'+(index===8?'openBuild(0)':'start('+(index+1)+')')+'">'+(index===8?'Build your own circuit':'Next mission →')+'</button>':'<button class="plain bottom" onclick="quiz=false;note=\'\';render()">← Back to experiment</button>')
  let tasks=level[3],ready=tasks?step===tasks.length:passed
  return '<h2 class="row"><em>'+icon('M21 12a9 9 0 1 1-9-9m5 9a5 5 0 1 1-5-5m0 5L22 2m-5 1v4h4',23)+'</em>Your mission</h2><p>'+level[2]+'</p><hr>'+
  (tasks?'<div><div class="line label">Try it <em>'+step+' / '+tasks.length+'</em></div>'+tasks.map((t,i)=>'<div class="step '+(step>i?'done':'')+'"><span class="num">'+(step>i?'✓':i+1)+'</span>'+t[1]+'</div>').join('')+'</div>':table())+
@@ -166,7 +181,7 @@ function render(){
  const free=index<0,double=parts.length>1,lit=output(code(),0)
  let focus=document.activeElement.id,open=$('#hint')?.open,scroll=window.scrollY
  $('#missions').className=free?'':'active';$('#lab').className=free?'active':''
- $('.progress').innerHTML='<em>'+icon('M8 3h8v6q0 5-4 5t-4-5zM8 5H4q0 6 4 6m8-6h4q0 6-4 6m-4 3v6m-4 0h8')+'</em> '+Object.keys(saved).length+' / 9 complete'
+ $('.progress').innerHTML='<em>'+icon('M8 3h8v6q0 5-4 5t-4-5zM8 5H4q0 6 4 6m8-6h4q0 6-4 6m-4 3v6m-4 0h8')+'</em> '+Object.keys(saved).length+' / 45 complete'
  main.innerHTML=`<div class="line title"><div><div class="tag">${free?'Sandbox':'Mission 0'+(index+1)+' &nbsp; / &nbsp; '+(index<2?'First signals':index<6?'Logic gates':'Circuit design')}</div><h1>${level[0]}</h1></div><button class="map" onclick="openMap()">${icon(grid)} <span>All </span>missions</button></div>
  <div class="layout"><section class="panel"><div class="scene"><canvas width="360" height="144" aria-label="Lighthouse at night"></canvas><div class="badge ${lit?'lit':''}">${double?'ONES':'BEACON'} ${lit?'ON':'OFF'}</div></div>
  <div class="board"><div class="line"><span class="label">Circuit board</span><button class="plain" onclick="start(index)">${icon('M3 4v6h6M3 10a9 9 0 1 1 1 7',16)} Reset</button></div>
@@ -200,12 +215,427 @@ function show(title,body){
  modal.innerHTML='<div class="line"><h2>'+title+'</h2><button aria-label="Close" onclick="modal.close()">×</button></div>'+body
  modal.showModal()
 }
-function openMap(){
- show('All missions',lessons.map((l,i)=>'<button class="item '+(i===index?'active':'')+'" onclick="start('+i+')"><em>0'+(i+1)+'</em>'+l[0]+(saved[i]?' ✓':'')+'</button>').join(''))
-}
 $('#guide').onclick=()=>show('Field guide','<p>A bit is a single 0 or 1. Switches send bits into a circuit. A gate applies a rule to these inputs. The result is its output.</p>'+Object.entries(gates).map(([k,v])=>'<hr><p><em>'+k+'</em> &nbsp; '+v[1]+'</p>').join('')+'<hr><p>Binary numbers use places worth 1, 2, 4, 8 and so on, starting on the right. For example, 101 means 4 + 0 + 1 = 5.</p>')
-$('#missions').onclick=()=>index<0?start(0):openMap()
-$('#lab').onclick=()=>start(-1)
-window.onresize=draw
-start(0)
+
+// Each recipe describes one possible build. Tests use independent truth functions.
+const chapters=['Your first wires','Rules with several inputs','Universal gates','Routing signals','Numbers and codes','Arithmetic circuits']
+const course=[]
+function mission(title,inputs,outputs,goal,idea,recipe,ends,truth,limit){
+ const steps=recipe?recipe.split(' ').map(s=>s.split(',')):[]
+ course.push({title,inputs:inputs.split(' '),outputs:outputs.split(' '),goal,idea,steps,ends:ends.split(' '),truth,limit})
+}
+mission('Your first wire','A','Light','Build a lamp that follows switch A. Flip the switch and watch the wire before testing.',
+ 'A switch produces a bit, either 0 (off) or 1 (on). A lamp reads it. An empty input shows ? because it has no signal yet. A wire simply carries a bit.','','A',a=>[a])
+mission('Light after dark','Day','Night','When Day is off, Night should glow. When Day is on, Night must go dark.',
+ 'NOT has one input. It changes a 0 into a 1 and a 1 into a 0. Put it between a switch and a lamp to make them disagree.','NOT,Day','0',a=>[1-a])
+mission('Both hands ready','Left Right','Run','A press should run only while both hand switches are on.',
+ 'A gate applies a rule. AND needs two 1s to make a 1. Try giving it one 1 first and notice why the machine stays off.','AND,Left,Right','0',(a,b)=>[a&b])
+mission('Two doorbells','Front Back','Ring','Ring if either doorbell is pressed, including when both are pressed.',
+ 'OR accepts at least one 1. Two switches have four possible settings. The table lists each setting so you can check even the unlikely case where both ring.','OR,Front,Back','0',(a,b)=>[a|b])
+mission('One seat left','A B','Board','There is one seat. Light Board if exactly one person asks to board.',
+ 'Exclusive OR (XOR) detects different inputs. Compare 01 and 11. OR accepts both pairs, but XOR rejects 11.','XOR,A,B','0',(a,b)=>[a^b])
+mission('Red or green','Go','Green Red','Build two traffic lights. Green must follow Go. Red must always show the opposite.',
+ 'One output can feed several inputs. This is called fan-out. Connect Go to Green and use that same output again to start another wire.','NOT,Go','Go 0',a=>[a,1-a])
+mission('Three keys','A B C','Open','All three keys must be turned to open the vault.',
+ 'A two-input gate can handle part of a larger decision. Check two keys first, then combine that result with the last key. Three switches give eight cases.','AND,A,B AND,0,C','1',(a,b,c)=>[a&b&c])
+mission('Keep it quiet','Call Mute','Sound','Let a call ring only when Mute is off.',
+ 'Turn a negative condition into a positive one. NOT Mute means sound is allowed. Combine permission with the call.','NOT,Mute AND,Call,0','1',(a,b)=>[a&(1-b)])
+mission('Storm warning','Wind Rain Armed','Warn','Warn if Wind or Rain is detected, but only when Armed is on.',
+ 'Grouping matters. Combine the weather signals before applying Armed. Test Wind alone while disarmed to catch a misplaced gate.','OR,Wind,Rain AND,0,Armed','1',(a,b,c)=>[(a|b)&c])
+mission('Emergency override','Key PIN SOS','Open','A key and PIN together open the door. SOS must also open it on its own.',
+ 'An override bypasses the normal decision. Build the normal path first, then let SOS join at the last gate.','AND,Key,PIN OR,0,SOS','1',(a,b,c)=>[(a&b)|c])
+mission('Majority vote','A B C','Pass','Pass a vote if at least two people say yes.',
+ 'List all winning pairs. If any pair votes yes, the motion passes. Three yes votes satisfy all three pairs, which is fine for OR.','AND,A,B AND,A,C AND,B,C OR,0,1 OR,3,2','4',(a,b,c)=>[+(a+b+c>=2)])
+mission('One clear winner','A B C','Win','Win only when exactly one of three players buzzes in. Reject three simultaneous buzzes.',
+ 'A chain of XOR gates reports an odd count. Three is odd too. Remove that case by checking whether all three buzzers are on.','XOR,A,B XOR,0,C AND,A,B NAND,2,C AND,1,3','4',(a,b,c)=>[+(a+b+c===1)])
+mission('A one-gate inverter','A','Out','Reverse A using only NAND gates.',
+ 'NAND means AND followed by NOT. When both pins receive the same bit, the AND part just copies the bit. The final inversion is all that remains.','NAND,A,A','0',a=>[1-a],'NAND')
+mission('Rebuild AND','A B','Out','Make AND using only NAND gates.',
+ 'Your previous inverter is a building block. Use it to reverse the inverted result of a NAND gate.','NAND,A,B NAND,0,0','1',(a,b)=>[a&b],'NAND')
+mission('Rebuild OR','A B','Out','Make inclusive OR with NAND gates alone.',
+ 'OR is false only when both inputs are false. Reverse each input, then reject the case where both reversed inputs are true. This is a De Morgan law.','NAND,A,A NAND,B,B NAND,0,1','2',(a,b)=>[a|b],'NAND')
+mission('The four-NAND puzzle','A B','Out','Make XOR using only NAND. Aim for four gates.',
+ 'Start with a shared signal that rules out two 1s. Pair it with A and B separately using NAND. A final NAND combines those two inverted paths.','NAND,A,B NAND,A,0 NAND,B,0 NAND,1,2','3',(a,b)=>[a^b],'NAND')
+mission('Rebuild AND with NOR','A B','Out','Make AND from NOR gates alone.',
+ 'NOR gives 1 only for two zeros. Feed it the opposites of A and B. A NOR with its inputs tied together works as NOT.','NOR,A,A NOR,B,B NOR,0,1','2',(a,b)=>[a&b],'NOR')
+mission('Equality from NOR','A B','Equal','Detect matching bits using only NOR gates.',
+ 'Share the neither-input signal across two more NOR gates. One detects 01 and the other detects 10. Matching means neither mismatch happened.','NOR,A,B NOR,A,0 NOR,B,0 NOR,1,2','3',(a,b)=>[+(a===b)],'NOR')
+mission('Choose a channel','A B S','Data','Route A when S is 0 and B when S is 1.',
+ 'A multiplexer chooses a source. Enable A with NOT S and B with S. Only one path can be enabled, so OR safely joins them.','NOT,S AND,A,0 AND,B,S OR,1,2','3',(a,b,s)=>[s?b:a])
+mission('Split a channel','Data S','Left Right','Send Data to Left for S = 0 and to Right for S = 1. The other lamp stays off.',
+ 'A demultiplexer steers one source to several destinations. Give each destination its own AND gate and enable just one.','NOT,S AND,Data,0 AND,Data,S','1 2',(d,s)=>[d&(1-s),d&s])
+mission('Address decoder','Hi Lo','Y0 Y1 Y2 Y3','Select exactly one lamp. Hi counts twos and Lo counts ones. For 10, light Y2.',
+ 'Each lamp recognises one address. For a desired 0 use the inverted signal. For a desired 1 use the original. AND the two conditions for each lamp.','NOT,Hi NOT,Lo AND,0,1 AND,0,Lo AND,Hi,1 AND,Hi,Lo','2 3 4 5',(a,b)=>[0,1,2,3].map(k=>+(k===2*a+b)))
+mission('Priority encoder','R1 R2 R3','Hi Lo','Show the highest active request as a two-bit number. R3 beats R2, which beats R1. Show 00 for none.',
+ 'Hi is on for 2 or 3. Lo is on for 3 or for 1 when 2 is absent. Test R1 and R2 together to see why the mask matters.','OR,R2,R3 NOT,R2 AND,R1,1 OR,R3,2','0 3',(a,b,c)=>bits(c?3:b?2:a,2))
+mission('Crossbar switch','A B Swap','X Y','Normally send A to X and B to Y. Exchange the signals when Swap is on.',
+ 'Build two selectors with opposite data inputs. Share the inverted control wire between them. Try unequal data to make the swap visible.','NOT,Swap AND,A,0 AND,B,Swap OR,1,2 AND,B,0 AND,A,Swap OR,4,5','3 6',(a,b,s)=>s?[b,a]:[a,b])
+mission('Four-way selector','A B C D Hi Lo','Out','Select A, B, C or D using addresses 00, 01, 10 or 11 respectively.',
+ 'Build a tree of three selectors. Lo chooses within each pair. Hi chooses which pair reaches the lamp. Six inputs give 64 possible settings.','NOT,Lo AND,A,0 AND,B,Lo OR,1,2 AND,C,0 AND,D,Lo OR,4,5 NOT,Hi AND,3,7 AND,6,Hi OR,8,9','10',(a,b,c,d,h,l)=>[[a,b,c,d][2*h+l]])
+mission('Even parity','A B C','Check','Add a check bit so the total number of 1s, including Check, is even.',
+ 'XOR tracks whether the count so far is odd. An odd number of 1s needs one more 1 to make the total even.','XOR,A,B XOR,0,C','1',(a,b,c)=>[(a+b+c)%2])
+mission('Transmission error','A B C Check','Error','Report an error when the received data and check bit contain an odd number of 1s.',
+ 'Recompute parity and compare it with Check. Flip two bits and notice a limitation. Even numbers of flipped bits escape this test.','XOR,A,B XOR,0,C XOR,1,Check','2',(a,b,c,d)=>[(a+b+c+d)%2])
+mission('Compare two numbers','A1 A0 B1 B0','Equal','Light Equal when the two-bit numbers A and B match. The digit marked 1 is worth two.',
+ 'XNOR recognises matching bits. Compare each pair of corresponding digits, then require both comparisons to pass.','XNOR,A1,B1 XNOR,A0,B0 AND,0,1','2',(a,b,c,d)=>[+(2*a+b===2*c+d)])
+mission('Which is larger?','A1 A0 B1 B0','More','Light More only if A is greater than B. Each number has a twos bit and a ones bit.',
+ 'Compare twos first. If A wins there, the ones cannot change the result. Only a tie in the twos lets the ones decide.','NOT,B1 AND,A1,0 XNOR,A1,B1 NOT,B0 AND,A0,3 AND,2,4 OR,1,5','6',(a,b,c,d)=>[+(2*a+b>2*c+d)])
+mission('Gray code dial','B2 B1 B0','G2 G1 G0','Convert binary to Gray code. Keep the highest bit and mark each neighbouring pair that differs.',
+ 'In this code only one bit changes between consecutive numbers. Compare binary 011 and 100 with their Gray outputs. Rotary sensors use this property at boundaries.','XOR,B2,B1 XOR,B1,B0','B2 0 1',(a,b,c)=>{let n=4*a+2*b+c;return bits(n^(n>>1),3)})
+mission('Decode the dial','G2 G1 G0','B2 B1 B0','Recover the three binary digits from a Gray code reading.',
+ 'Copy the top digit. Each next Gray bit tells you whether to flip the previous decoded bit. XOR with 1 flips a bit, while XOR with 0 copies it.','XOR,G2,G1 XOR,0,G0','G2 0 1',(a,b,c)=>[a,a^b,a^b^c])
+mission('Wire a half adder','A B','Carry Sum','Add two bits. Carry counts twos and Sum counts ones. For 1 + 1 show 10.',
+ 'The ones bit is 1 for exactly one active input. The twos bit needs both. Branch each switch to both gates.','XOR,A,B AND,A,B','1 0',(a,b)=>bits(a+b,2))
+mission('Subtract a bit','A B','Borrow Diff','Subtract B from A. If A is smaller, borrow a two before subtracting and light Borrow.',
+ 'For 0 minus 1, borrow 2 to get 2 minus 1 = 1. The low bit records a difference whenever the inputs disagree.','NOT,A AND,0,B XOR,A,B','1 2',(a,b)=>[+(a<b),(a-b+2)%2])
+mission('Full adder','A B Cin','Carry Sum','Add A, B and an incoming carry Cin. Show the total in twos and ones.',
+ 'Use a half adder for A and B. Add Cin to the first sum with a second half adder. Either stage can produce the outgoing carry.','XOR,A,B AND,A,B XOR,0,Cin AND,0,Cin OR,1,3','4 2',(a,b,c)=>bits(a+b+c,2))
+mission('Count up by one','B2 B1 B0','C S2 S1 S0','Increase the three-bit number by one. C is worth eight. For 111 the answer is 1000.',
+ 'Flip the ones bit every time. A higher bit flips only if every lower bit was 1. The carry travels towards the higher places.','NOT,B0 XOR,B1,B0 AND,B1,B0 XOR,B2,2 AND,B2,2','4 3 1 0',(a,b,c)=>bits(4*a+2*b+c+1,4))
+mission('Add two numbers','A1 A0 B1 B0','Four Two One','Add two two-bit numbers. Show the sum using lamps worth four, two and one.',
+ 'Use a half adder on the ones. Feed its carry to a full adder on the twos. Try 01 + 11 and watch a carry move across both columns.','XOR,A0,B0 AND,A0,B0 XOR,A1,B1 AND,A1,B1 XOR,2,1 AND,2,1 OR,3,5','6 4 0',(a,b,c,d)=>bits(2*a+b+2*c+d,3))
+mission('Build a tiny ALU','A B Mode','High Low','Build an arithmetic logic unit. Mode 0 adds A and B. Mode 1 computes A AND B with High off.',
+ 'Processors select between operations. Build the sum and carry, reuse the carry as the AND result, then route the right outputs with Mode.','XOR,A,B AND,A,B NOT,Mode AND,2,1 AND,2,0 AND,Mode,1 OR,4,5','3 6',(a,b,m)=>m?[0,a&b]:bits(a+b,2))
+function bits(n,width){return Array.from({length:width},(_,i)=>(n>>(width-i-1))&1)}
+
+
+const kinds=Object.keys(gates).slice(1)
+let building=false,task,number,nodes=[],undoStack=[],redoStack=[],pending=null,selected=null,feedback='',zoom=1,guided=false,checked=false,tableOpen=false,attempt=false,volatile=false
+const get=id=>nodes.find(n=>n.id===id)
+const inputs=()=>nodes.filter(n=>n.type==='Switch')
+const lamps=()=>nodes.filter(n=>n.type==='Lamp')
+const symbol=n=>n.type==='Switch'||n.type==='Lamp'?n.name:n.type+' #'+n.id
+const arity=t=>t==='Switch'?0:t==='Lamp'||t==='NOT'?1:2
+const key=()=>'logic-board-v2-'+number
+function snapshot(){return JSON.stringify(nodes)}
+function stash(){
+ try{localStorage.setItem(key(),snapshot())}catch{volatile=true}
+}
+function edit(change){
+ undoStack.push(snapshot());if(undoStack.length>100)undoStack.shift()
+ redoStack=[];change();checked=false;attempt=false;feedback='';pending=null;stash();paint()
+}
+function rewind(back=true){
+ let from=back?undoStack:redoStack,to=back?redoStack:undoStack
+ if(!from.length)return
+ to.push(snapshot());nodes=JSON.parse(from.pop());pending=selected=null;feedback='';checked=attempt=false;stash();paint()
+}
+// Evaluate each node once per input row. Missing pins propagate an unknown value.
+function evaluateBoard(row){
+ const values=new Map(),sources=inputs()
+ function visit(n){
+ if(!n)return null
+ if(values.has(n.id))return values.get(n.id)
+ values.set(n.id,null)
+ let args=n.ins.map(id=>visit(get(id)))
+ let value=n.type==='Switch'?(row?row[sources.indexOf(n)]:n.bit):args.includes(null)?null:n.type==='Lamp'?args[0]:gates[n.type][0](...args)
+ values.set(n.id,value);return value
+ }
+ nodes.forEach(visit);return values
+}
+function depends(id,on,seen=new Set()){
+ if(id===on)return true
+ if(seen.has(id))return false
+ seen.add(id)
+ return !!get(id)?.ins.some(i=>depends(i,on,seen))
+}
+function rows(){
+ let m=task?task.inputs.length:inputs().length
+ if(m>8)return []
+ return Array.from({length:2**m},(_,i)=>{
+ let row=bits(i,m),values=evaluateBoard(inputs().map(n=>row[(task?task.inputs:inputs().map(x=>x.name)).indexOf(n.name)]))
+ let want=task?.truth(...row),out=(task?task.outputs:lamps().map(x=>x.name)).map(name=>values.get(lamps().find(n=>n.name===name)?.id)??null)
+ return {row,want,out,pass:want?.every((v,j)=>out[j]===v)}
+ })
+}
+function problem(){
+ if(task){
+ for(let name of task.inputs)if(!inputs().some(n=>n.name===name))return 'Add the '+name+' switch. Each switch supplies one input bit.'
+ for(let name of task.outputs)if(!lamps().some(n=>n.name===name))return 'Add the '+name+' lamp so we can read its result.'
+ }
+ let n=nodes.find(n=>n.ins.includes(null))
+ if(n)return symbol(n)+' needs a wire on its '+pinName(n,n.ins.indexOf(null))+'. Look for the hollow circle on the left.'
+ if(!lamps().length)return 'Add a lamp to read the result.'
+ let loose=nodes.find(n=>n.type!=='Lamp'&&!lamps().some(l=>depends(l.id,n.id)))
+ if(loose)return symbol(loose)+' has no path to a lamp. Connect it or remove it.'
+ return ''
+}
+function testBoard(){
+ feedback=problem();pending=null;attempt=true
+ if(feedback){paint();return}
+ let tests=rows(),bad=tests.find(t=>!t.pass)
+ if(bad){
+ applyRow(bad.row)
+ let i=bad.want.findIndex((v,j)=>v!==bad.out[j])
+ feedback=tests.filter(t=>t.pass).length+' of '+tests.length+' cases pass. With '+task.inputs.map((s,j)=>s+' = '+bad.row[j]).join(', ')+', '+task.outputs[i]+' should be '+bad.want[i]+'. Your circuit gives '+bad.out[i]+'. Trace the wire back from this lamp.'
+ tableOpen=true
+ }else{
+ checked=true;feedback='';saved[9+number]=true
+ try{localStorage.setItem('logic-v1',JSON.stringify(saved))}catch{volatile=true}
+ }
+ paint()
+}
+function applyRow(row){
+ inputs().forEach((n,i)=>n.bit=row[task?task.inputs.indexOf(n.name):i]);stash()
+}
+function place(type){
+ let arr=type==='Switch'?inputs():lamps(),names=type==='Switch'?task?.inputs:task?.outputs
+ let name=''
+ if(['Switch','Lamp'].includes(type)){
+ if(names){name=names.find(v=>!arr.some(n=>n.name===v));if(!name)return}
+ else{let i=1;while(arr.some(n=>n.name===type[0]+i))i++;name=type[0]+i}
+ }
+ let n={id:1+Math.max(0,...nodes.map(n=>n.id)),type,name,bit:0,ins:Array(arity(type)).fill(null),x:0,y:0}
+ edit(()=>{
+ nodes.push(n)
+ if(nodes.some(v=>v.moved)){
+ n.x=type==='Switch'?32:type==='Lamp'?472:252;n.y=45
+ while(nodes.some(v=>v!==n&&Math.abs(v.x-n.x)<152&&Math.abs(v.y-n.y)<89))n.y+=106
+ }else arrange()
+ selected=n.id
+ })
+ reveal(n)
+}
+function reveal(n){
+ let view=$('#viewport')
+ if(!view)return
+ let x=n.x*zoom,y=n.y*zoom
+ if(x<view.scrollLeft||x+136*zoom>view.scrollLeft+view.clientWidth)view.scrollLeft=Math.max(0,x+56*zoom-view.clientWidth/2)
+ if(y<view.scrollTop||y+88*zoom>view.scrollTop+view.clientHeight)view.scrollTop=Math.max(0,y+34*zoom-view.clientHeight/2)
+}
+function arrange(){
+ nodes.forEach(n=>delete n.moved)
+ let depth=new Map()
+ function rank(n){
+ if(!n||n.type==='Switch')return 0
+ if(!depth.has(n.id))depth.set(n.id,1+Math.max(0,...n.ins.map(i=>rank(get(i)))))
+ return depth.get(n.id)
+ }
+ const groups=[inputs()]
+ for(let n of nodes)if(kinds.includes(n.type)){
+ let col=rank(n)
+ while(groups[col]?.length>=5)col++
+ ;(groups[col]??=[]).push(n)
+ }
+ if(groups.length===1&&(!task||task.steps.length))groups.push([])
+ groups.push(lamps())
+ let height= Math.max(340,...groups.map(g=>g.length*106+30))
+ groups.forEach((group,x)=>group.forEach((n,y)=>{
+ n.x=32+Math.round(x*(groups.length>3?188:Math.max(202,440/(groups.length-1))))
+ n.y=Math.round(height/2-34+(y-(group.length-1)/2)*106)
+ }))
+}
+function removePart(id){
+ edit(()=>{nodes=nodes.filter(n=>n.id!==id);nodes.forEach(n=>n.ins=n.ins.map(i=>i===id?null:i));selected=null})
+}
+function pinName(n,p){return p<0?'output':n.ins.length===1?'input':p?'lower input':'upper input'}
+function pin(id,p){
+ let n=get(id);feedback=''
+ if(pending?.id===id&&pending.p===p){pending=null;paint();return}
+ if(!pending){
+ if(p>=0&&n.ins[p]!=null){edit(()=>n.ins[p]=null);return}
+ pending={id,p};selected=id;paint();return
+ }
+ if((pending.p<0)===(p<0)){
+ feedback='A wire needs one output on the right and one input on the left. Pick the other kind of pin.';paint();return
+ }
+ let source=p<0?id:pending.id,dest=p<0?get(pending.id):n,slot=p<0?pending.p:p
+ if(depends(source,dest.id)){feedback='That creates a loop. In these circuits a gate cannot depend on its own answer. Choose a different pin.';paint();return}
+ edit(()=>{dest.ins[slot]=source;selected=dest.id;if(!nodes.some(n=>n.moved))arrange()})
+}
+function flip(id){get(id).bit^=1;selected=id;feedback='';stash();paint()}
+function openBuild(i){
+ building=true;number=i;task=course[i];modal.close();checked=attempt=tableOpen=false;guided=i>=0&&i<3
+ pending=selected=null;feedback='';undoStack=[];redoStack=[];nodes=[];zoom=1
+ try{nodes=JSON.parse(localStorage.getItem(key()))||[]}catch{volatile=true}
+ if(task&&nodes.length&&!problem())checked=rows().every(t=>t.pass)&&!!saved[9+i]
+ main.className='workshop'
+ main.innerHTML=`<div class="line title"><div><div class="tag">${task?'Mission '+(10+i)+' · '+chapters[Math.floor(i/6)]:'Sandbox · Free build'}</div><h1>${task?task.title:'Circuit workshop'}</h1></div><button class="map" onclick="openMap()">${icon(grid)} Missions</button></div>
+ <div class="workspace"><section class="panel editor"><div id="tray"></div><div id="tools"></div><div id="viewport"><div id="paper"><div id="stage"></div></div></div><div id="status"></div></section><section class="panel coach"></section></div><div id="results"></div>`
+ $('#missions').className='';$('#build').className=task?'active':'';$('#lab').className=task?'':'active'
+ paint();fitBoard();window.scrollTo(0,0)
+}
+function fitBoard(){
+ zoom=Math.min(1,Math.max(.48,($('#viewport').clientWidth-4)/boardSize()[0]));paint()
+}
+function boardSize(){return [Math.max(590,...nodes.map(n=>n.x+144)),Math.max(344,...nodes.map(n=>n.y+100))]}
+function zoomBy(delta){zoom=Math.min(1.6,Math.max(.4,zoom+delta));paint()}
+
+
+// Find the next unfinished connection in an example circuit. Either pin order works.
+function tip(){
+ for(let s of task.inputs)if(!inputs().some(n=>n.name===s))return {add:'Switch',msg:'Add a switch for '+s+'. '+(inputs().length?'Each switch can change independently.':'Choose Switch in the parts tray.')}
+ for(let s of task.outputs)if(!lamps().some(n=>n.name===s))return {add:'Lamp',msg:'Add the '+s+' lamp. Its left pin will receive the answer.'}
+ let refs=Object.fromEntries(inputs().map(n=>[n.name,n])),used=[]
+ function wire(n,wanted){
+ let remaining=n.ins.slice()
+ for(let ref of wanted){
+ let src=refs[ref],i=remaining.indexOf(src.id)
+ if(i>=0){remaining[i]=-1;continue}
+ let p=n.ins.indexOf(null);if(p<0)p=remaining.findIndex(v=>v!==-1)
+ if(depends(src.id,n.id))return {msg:'This layout uses a different gate order. Test your version or undo a connection before following this example.'}
+ let start=pending?.id===src.id&&pending.p===-1
+ return {from:src.id,to:n.id,p,msg:(start?'Now tap ':('Tap the right pin of '+symbol(src)+', then '))+'the '+pinName(n,p)+' on '+symbol(n)+'. '+(n.ins[p]?'This replaces the existing wire.':n.type==='Lamp'?'The lamp reads the result.':gates[n.type][1])}
+ }
+ }
+ for(let i=0;i<task.steps.length;i++){
+ let [type,...sources]=task.steps[i]
+ let n=nodes.find(n=>n.type===type&&!used.includes(n))
+ if(!n)return {add:type,msg:'Add '+type+' from the tray. '+gates[type][1]}
+ used.push(n);refs[i]=n
+ let next=wire(n,sources);if(next)return next
+ }
+ for(let [i,name] of task.outputs.entries()){
+ let next=wire(lamps().find(n=>n.name===name),[task.ends[i]]);if(next)return next
+ }
+ return {msg:problem()||'Wiring complete. Flip a switch to predict what changes. Then test every input combination.'}
+}
+function guidePanel(t){
+ let free=!task,tests=task?2**task.inputs.length:0
+ let info=free?'<h2>Free build</h2><p>Add switches, gates and lamps. Tap a right pin and then a left pin to wire them. Tap a switch to change its bit.</p><button onclick="start(-1)">Explore single gates →</button>':
+ `<h2>${checked?'✓ Circuit verified':'Your mission'}</h2><p>${task.goal}</p>${task.limit?'<strong class="notice">'+task.limit+' gates only</strong>':''}
+ <div class="concept"><div class="tag">${checked?'Why it works':'How to think about it'}</div><p>${task.idea}</p></div>`
+ if(task&&!checked)info+=`<button class="plain help" aria-pressed="${guided}" onclick="guided=!guided;paint()">${guided?'− Hide walkthrough':'+ Guide me step by step'}</button>${t?'<div class="next"><div class="label">Next step</div>'+t.msg+'</div>':''}`
+ if(feedback)info+='<div class="warning" role="alert">'+feedback+'</div>'
+ if(checked)info+='<div class="good" role="status">All '+tests+' input combinations passed.</div>'
+ info+='<div class="bottom actions">'+(task?(checked?`<button class="action" onclick="${number===course.length-1?'openMap()':'openBuild('+(number+1)+')'}">${number===course.length-1?'Review all missions':'Next mission →'}</button>`:`<button class="action" onclick="testBoard()">Test all ${tests} cases →</button>`):'')+
+ '<button onclick="tableOpen=!tableOpen;paint();if(tableOpen)$(\'#results\').scrollIntoView({block:\'nearest\'})">'+(tableOpen?'Hide':'Show')+' truth table</button></div>'
+ $('.coach').innerHTML=info
+}
+function resultPanel(){
+ if(!tableOpen){$('#results').innerHTML='';return}
+ let data=rows(),labels=task?.inputs||inputs().map(n=>n.name),outs=task?.outputs||lamps().map(n=>n.name)
+ let head=labels.map(s=>'<th>'+s+'</th>').join('')+outs.map(s=>'<th>'+s+'</th>').join('')+(task?'<th>Target</th>':'')
+ let html=data.map(({row,out,want,pass},i)=>{
+ let active=inputs().length===row.length&&inputs().every(n=>n.bit===row[labels.indexOf(n.name)])
+ return '<tr class="'+(active?'current':'')+'"><td><button class="load" onclick="applyRow(bits('+i+','+labels.length+'));feedback=\'\';paint()">Try</button></td>'+row.map(v=>'<td>'+v+'</td>').join('')+out.map((v,j)=>'<td class="'+(want&&v!==want[j]?'notice':'good')+'">'+(v??'?')+'</td>').join('')+(task?'<td>'+want.join(' ')+' '+(pass?'✓':'×')+'</td>':'')+'</tr>'
+ }).join('')
+ $('#results').innerHTML='<section class="panel results"><h2>Truth table</h2><p>'+(data.length?'Each row is one input combination. Choose Try to send it through your circuit. '+(task?'Target bits follow the lamp columns from left to right.':''):'Live tables support up to eight switches. You can still flip switches on the board.')+'</p><div><table><thead><tr><th></th>'+head+'</tr></thead><tbody>'+html+'</tbody></table></div></section>'
+}
+function updateProgress(){
+ $('.progress').innerHTML='<em>'+icon('M8 3h8v6q0 5-4 5t-4-5zM8 5H4q0 6 4 6m8-6h4q0 6-4 6m-4 3v6m-4 0h8')+'</em> '+Object.keys(saved).length+' / '+(course.length+9)+' complete'
+}
+function manual(){
+ show('Wiring guide',`<p><em>1. Add parts.</em> Choose a part to place it. Switches supply bits and lamps display answers. Gates process bits. A ? means a required input has no signal.</p>
+ <p><em>2. Connect.</em> Tap an output on the right and then an input on the left. One output can feed several inputs. Crossing wires stay separate. Each input accepts one wire.</p>
+ <p><em>3. Change a wire.</em> Tap a connected input to unplug it. To replace it, choose a new source first. Press Escape or tap the board to cancel.</p>
+ <p><em>4. Arrange.</em> Drag the body of a part. Layout sorts the parts by signal path. Select a part to inspect it or remove it. Undo also restores a cleared board.</p>
+ <p><em>5. Debug.</em> Flip switches or load a row from the truth table. Follow the moving dots for 1. A plain blue wire carries 0. Each gate displays its live result. Test checks every row and loads the first failing case.</p>
+ <p>These circuits have no memory. Feedback loops are excluded. Your browser stores a separate board for each mission and the sandbox.</p>`)
+}
+
+
+function paint(){
+ if(!building)return
+ let prev=document.activeElement,focusName=prev?.getAttribute("aria-label"),focusCode=prev?.getAttribute("onclick")
+ let t=guided&&!checked&&task?tip():null
+ updateProgress()
+ let types=['Switch','Lamp',...(task?.limit?[task.limit]:kinds)]
+ $('#tray').innerHTML=types.map(type=>{
+ const names=type==='Switch'?task?.inputs:type==='Lamp'?task?.outputs:null
+ let disabled=names&&names.length===(type==='Switch'?inputs():lamps()).length
+ return `<button class="${type==='Switch'?'source':type==='Lamp'?'sink':'chip'} ${type===t?.add?'suggest':''}" title="${gates[type]?.[1]||'Add '+type}" ${disabled?'disabled':''} onclick="place('${type}')">+ ${type}</button>`
+ }).join('')+'<button onclick="manual()">? Wiring</button>'
+ let node=get(selected)
+ $('#tools').innerHTML=`<button ${undoStack.length?'':'disabled'} onclick="rewind()">↶ Undo</button><button ${redoStack.length?'':'disabled'} onclick="rewind(false)">↷ Redo</button>
+ <button onclick="edit(arrange);fitBoard()">Layout</button><button onclick="edit(()=>{nodes=[];selected=null})" ${nodes.length?'':'disabled'}>Clear</button><span></span><button aria-label="Zoom out" onclick="zoomBy(-.15)">−</button><button onclick="fitBoard()">Fit</button><button aria-label="Zoom in" onclick="zoomBy(.15)">+</button>`
+ let [w,h]=boardSize(),stage=$('#stage')
+ stage.style.cssText='width:'+w+'px;height:'+h+'px;transform:scale('+zoom+')'
+ $('#paper').style.cssText='width:'+w*zoom+'px;height:'+h*zoom+'px'
+ let values=evaluateBoard()
+ function socket(n,p){
+ let active=pending?.id===n.id&&pending.p===p
+ let hint=(p<0&&t?.from===n.id)||(p>=0&&t?.to===n.id&&p===t.p)
+ let linked=p<0?nodes.some(v=>v.ins.includes(n.id)):n.ins[p]!=null
+ let val=values.get(p<0?n.id:n.ins[p])
+ return `<button class="socket ${p<0?'right':'left'} ${linked?'linked':''} ${active?'chosen':hint?'aim':''} ${val?'high':''}" style="top:${socketY(n,p)-16}px" aria-label="${symbol(n)} ${pinName(n,p)}" title="${symbol(n)} · ${pinName(n,p)} · ${val??'?'}" onclick="pin(${n.id},${p})"></button>`
+ }
+ stage.innerHTML='<svg id="lines" aria-hidden="true"></svg>'+nodes.map(n=>{
+ let v=values.get(n.id),type=n.type
+ let face=type==='Switch'?`<button class="flip" aria-label="Toggle ${n.name}" aria-pressed="${!!v}" onclick="flip(${n.id})">${v?'1 • ON':'0 • OFF'}</button>`:type==='Lamp'?'<span class="shine">'+icon(bulb,18)+' '+(v??'?')+'</span>':'<span class="reading">'+n.ins.map(i=>values.get(i)??'?').join(' ')+' → '+(v??'?')+'</span>'
+ return `<div class="part ${type} ${v?'powered':''} ${selected===n.id?'selected':''}" data-id="${n.id}" style="left:${n.x}px;top:${n.y}px"><button class="partName" onclick="inspect(${n.id})">${symbol(n)}</button>${face}${n.ins.map((_,i)=>socket(n,i)).join('')}${type==='Lamp'?'':socket(n,-1)}</div>`
+ }).join('')
+ drawBoard(values)
+ let status=pending?'Selected '+symbol(get(pending.id))+' '+pinName(get(pending.id),pending.p)+'. Tap '+(pending.p<0?'a left input.':'a right output.'):node?symbol(node)+' · '+(gates[node.type]?.[1]||(node.type==='Lamp'?'Reads a bit from its left pin.':'Tap ON or OFF to change the bit.')):'Tap a right pin, then a left pin. Drag parts to move them.'
+ $('#status').innerHTML='<span>'+status+'</span>'+(pending?'<button onclick="cancelPin()">Cancel</button>':node?'<button onclick="removePart('+node.id+')">Remove</button>':'<span class="tiny">'+(volatile?'Storage unavailable':'Autosave on')+'</span>')
+ guidePanel(t);resultPanel()
+ if(!nodes.length)$('#paper').insertAdjacentHTML('beforeend','<div class="empty">'+icon('M2 7h8v10h12M2 4v6m20 4v6',34)+'<h3>Your board is empty</h3>Choose + Switch to begin</div>')
+ if(focusCode||focusName){
+ let restore=[...main.querySelectorAll('button')].find(b=>!b.disabled&&(focusName?b.getAttribute('aria-label')===focusName:b.getAttribute('onclick')===focusCode))
+ restore?.focus({preventScroll:true})
+ }
+ if(!$('#viewport').dataset.ready){$('#viewport').dataset.ready='yes';wireGestures()}
+}
+function socketY(n,p){return p<0||n.ins.length===1?34:p?51:17}
+function drawBoard(values=evaluateBoard()){
+ let lines=''
+ nodes.forEach(n=>n.ins.forEach((id,i)=>{
+ let from=get(id);if(!from)return
+ let x=from.x+112,y=from.y+34,u=n.x,v=n.y+socketY(n,i)
+ let bypass=u-x>240&&nodes.some(other=>other.x>x&&other.x<u-116&&Math.abs(other.y+34-(y+(v-y)*(other.x+56-x)/(u-x)))<57)
+ let top=12+(id%5)*4
+ let d=bypass?'M'+x+' '+y+'h22 V'+top+' H'+(u-22)+' V'+v+' H'+u:u-x>55?'M'+x+' '+y+' C'+(x+(u-x)*.47)+' '+y+' '+(u-(u-x)*.47)+' '+v+' '+u+' '+v:
+ 'M'+x+' '+y+'h22 V'+Math.max(8,Math.min(y,v)-55)+' H'+(u-22)+' V'+v+' H'+u
+ let val=values.get(id)
+ lines+='<path d="'+d+'" class="outline"/><path d="'+d+'" class="trace '+(val?'litWire':val===null?'unknown':'')+'"/>'+(val?'<path d="'+d+'" class="wire pulse"/>':'')
+ }))
+ $('#lines').innerHTML=lines
+}
+function inspect(id){selected=id;pending=null;feedback='';paint()}
+function cancelPin(){pending=selected=null;feedback='';paint()}
+function wireGestures(){
+ let drag=null,view=$('#viewport')
+ view.onpointerdown=e=>{
+ if(e.target.closest('.socket,.flip'))return
+ let el=e.target.closest('.part')
+ if(!el){if(pending||selected)cancelPin();return}
+ let n=get(+el.dataset.id)
+ drag={n,el,x:e.clientX,y:e.clientY,ox:n.x,oy:n.y,before:snapshot(),moved:false}
+ }
+ view.onpointermove=e=>{
+ if(!drag||!e.buttons)return
+ let d=drag,dx=(e.clientX-d.x)/zoom,dy=(e.clientY-d.y)/zoom
+ if(!d.moved&&Math.hypot(dx,dy)<5)return
+ if(!d.moved)view.setPointerCapture(e.pointerId)
+ d.moved=true;d.n.moved=true
+ d.n.x=Math.round(Math.max(25,Math.min($('#stage').offsetWidth-138,d.ox+dx)))
+ d.n.y=Math.round(Math.max(24,Math.min($('#stage').offsetHeight-88,d.oy+dy)))
+ d.el.style.left=d.n.x+'px';d.el.style.top=d.n.y+'px';drawBoard()
+ }
+ view.onpointerup=view.onpointercancel=e=>{
+ if(drag?.moved){
+ undoStack.push(drag.before);redoStack=[];selected=drag.n.id;pending=null;stash();paint()
+ }else if(drag&&!e.target.closest('button'))inspect(drag.n.id)
+ drag=null
+ }
+}
+document.addEventListener('keydown',e=>{
+ if(!building||modal.open)return
+ if(e.key==='Escape')cancelPin()
+ if(e.key.toLowerCase()==='z'&&(e.ctrlKey||e.metaKey)){e.preventDefault();rewind(!e.shiftKey)}
+ if(e.key==='Delete'&&selected)removePart(selected)
+})
+function openMap(){
+ const item=(n,title)=>`<button class="item ${(building?number>=0&&number+9===n:index===n)?'active':''}" onclick="${n<9?'start('+n+')':'openBuild('+(n-9)+')'}"><em>${String(n+1).padStart(2,'0')}</em>${title} ${saved[n]?'✓':''}</button>`
+ show('Mission library','<p>9 guided experiments · 36 circuit builds</p><button class="action" onclick="resume()">Continue building →</button>'+['Guided experiments',...chapters].map((title,i)=>{
+ let start=i?9+(i-1)*6:0
+ return '<details class="chapter" '+((building?Math.floor(number/6)+1:0)===i?'open':'')+'><summary>'+title+' · '+(i?6:9)+'</summary>'+(i?course.slice(start-9,start-3):lessons).map((v,j)=>item(start+j,i?v.title:v[0])).join('')+'</details>'
+ }).join(''))
+ modal.scrollTop=0
+}
+function resume(){
+ let i=course.findIndex((_,i)=>!saved[i+9]);openBuild(i<0?0:i)
+}
+$('#build').onclick=resume
+$('#missions').onclick=openMap
+$('#lab').onclick=()=>openBuild(-1)
+function enterLab(){
+ if(location.hash==='#build')openBuild(0)
+ else if(location.hash==='#sandbox')openBuild(-1)
+ else start(0)
+}
+window.addEventListener('hashchange',enterLab)
+window.onresize=()=>building?fitBoard():draw()
+
+enterLab()
 </script></html>
