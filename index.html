@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayman’s LogicLab • Digital circuits</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090f1c;color:#f2f6ff;font:16px/1.5 "Segoe UI",sans-serif;--mint:#62f4cf;--edge:#293850;--dim:#aebed6;color-scheme:dark}button,select{cursor:pointer;color:inherit;font:inherit;font-weight:600;border:1px solid #344563;background:#1b2941;border-radius:10px;padding:10px 16px;transition:.18s}button:hover,select:hover{border-color:var(--mint);color:var(--mint)}button:active{transform:translateY(2px)}:focus-visible{outline:3px solid #ffc572;outline-offset:3px}header{background:#10192b;border-bottom:1px solid var(--edge)}nav,main{max-width:1240px;margin:auto;padding:0 4%}nav,.row,.brand,nav button,.line{display:flex;align-items:center;gap:10px}nav{height:78px;gap:18px}.brand{font-size:24px;font-weight:750;letter-spacing:-1px;margin-right:22px;line-height:1}.brand small{display:block;font:600 10px/1.3 'Segoe UI';letter-spacing:2px;color:#bccbe2}em,.active,summary,.tag{color:var(--mint);font-style:normal}nav button,.plain{font-size:14px;border:0;background:none;color:var(--dim);padding:10px}.active{background:#173537}.progress{margin-left:auto;font-size:14px;color:var(--dim)}svg{vertical-align:middle}main{padding-bottom:40px}.line{justify-content:space-between}.title{margin:34px 0 23px}h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,4vw,44px);letter-spacing:-1.5px;line-height:1.25;margin-top:6px}.tag,.label{font:bold 12px/1.5 Consolas,monospace;letter-spacing:1.5px;text-transform:uppercase}.label{color:#a6b9d5}.layout{display:grid;grid-template-columns:1.93fr 1fr;gap:22px}.panel,dialog{background:#121d30;border:1px solid var(--edge);border-radius:19px;overflow:hidden;box-shadow:0 10px 32px #0002}.scene{position:relative}.scene canvas{width:100%;display:block;image-rendering:pixelated}.badge{position:absolute;left:18px;top:16px;background:#091529dd;border:1px solid #60769580;padding:6px 11px;border-radius:20px;font:600 12px monospace;letter-spacing:1px}.badge:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:7px}.lit{color:#ffe297}.board{background:radial-gradient(#263650 1px,transparent 1.3px) center/19px 19px,#0e1829;border-top:1px solid #344562;padding:12px 22px 24px}.board .line{margin-bottom:14px}.circuit{display:grid;grid-template-columns:1fr 1fr 1fr;position:relative;min-height:162px;align-items:center}.column{display:grid;justify-items:center;gap:19px;z-index:1;pointer-events:none}.column>*{pointer-events:auto}.wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.wire{stroke:#50607b;stroke-width:4;fill:none}.hot{stroke:var(--mint);filter:drop-shadow(0 0 4px #38e6af88)}.pulse{stroke:white;stroke-width:2;stroke-dasharray:4 20;animation:run 1s linear infinite}@keyframes run{to{stroke-dashoffset:-48}}.unit{text-align:center;min-width:98px;background:#18263d;border:1px solid #40526f;border-radius:13px;box-shadow:0 5px 0 #070e1c;padding:11px 14px;font-size:14px;font-weight:600}.unit.on{border-color:var(--mint);color:var(--mint)}.toggle{display:block;width:60px;border-radius:8px;background:#0c1526;padding:4px;margin:9px auto;box-shadow:inset 0 2px 4px #0008}.toggle b{display:block;background:linear-gradient(#f9fcff,#a3b7ce);color:#1a2943;width:26px;border-radius:5px;transition:.2s}.on b{transform:translateX(26px);background:var(--mint)}.lamp{color:#a4b6ca}.lamp.on{color:#ffda77;border-color:currentColor}.lamp svg{display:block;margin:4px auto}.lamp.on svg{filter:drop-shadow(0 0 8px orange)}.gate{font:700 16px monospace;color:#c7b3ff;border-color:#9274dd;background:#2d2550;padding:16px 12px;border-radius:8px 26px 26px 8px}.foot{border-top:1px solid var(--edge);padding:16px 22px;color:#bcccdf;font-size:14px}.lesson{padding:26px;display:flex;flex-direction:column;gap:18px}h2{font-size:22px;letter-spacing:-.5px}p{color:#becde2;line-height:1.6}hr{width:100%;margin:2px 0;border:0;border-top:1px solid var(--edge)}.action{background:var(--mint);border-color:transparent;color:#062820;width:100%;padding:13px}.action:hover{color:#062820;background:#98ffe4}.step{display:flex;align-items:baseline;gap:12px;margin-top:13px}.num{flex:none;border:1px solid #4b607e;border-radius:50%;width:24px;text-align:center;font:14px/22px monospace;color:#cbd8e9}.done .num{background:#194740;color:var(--mint);border-color:#317566}.done{color:#aac2cb}summary{cursor:pointer;font-size:14px;font-weight:600}details p{font-size:14px;margin-top:9px}.bottom{margin-top:auto}.answers{display:grid;gap:9px}.answers button{text-align:left}.notice{color:#ffda97;font-size:15px}.good{color:var(--mint)}dialog{width:min(500px,94%);max-height:85dvh;overflow:auto;padding:22px;color:inherit}dialog::backdrop{background:#020919c9;backdrop-filter:blur(5px)}dialog button.item{display:flex;gap:14px;width:100%;margin:9px 0;text-align:left}dialog p{margin:12px 0}table{width:100%;text-align:center;border-collapse:collapse;font:15px/2 monospace}td,th{border-bottom:1px solid var(--edge)}.current{background:#174139;color:var(--mint)}.map{font-size:14px}.board button.plain{padding:6px}.line svg{margin-right:5px}select{max-width:100%}.switch:first-child{border-color:#57dbc0}.tiny{font-size:13px;color:var(--dim)}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.lesson{gap:14px}nav{gap:4px}.brand{margin-right:auto}.progress{margin-left:0}.circuit{min-height:125px}.title{margin:22px 0 17px}}
+@media(max-width:620px){nav{height:auto;flex-wrap:wrap;padding-block:14px;justify-content:space-between}.progress{order:-1}.brand{order:-2;width:65%;font-size:21px}nav button{font-size:13px;gap:5px;padding:8px 6px}.title{margin-top:11px}.map{padding:8px;font-size:12px}.map span{display:none}.board{padding:7px 5px 17px}.board .line{padding:0 10px;margin-bottom:6px}.unit{min-width:75px;padding:7px;font-size:13px}.lesson{padding:19px}.layout{gap:13px}.badge{top:9px;left:9px;font-size:10px}.foot{padding:12px 15px}.gate{padding:11px 3px;font-size:13px}.tag,.label{font-size:11px}.column{gap:12px}.lamp svg{width:34px;height:34px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<header><nav><div class="brand"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#62f4cf" stroke-width="3"><rect x="6" y="6" width="28" height="28" rx="7"/><path d="M14 0v6m12-6v6M14 34v6m12-6v6M0 14h6m-6 12h6m28-12h6m-6 12h6M10 23h6v-8h8v8h6"/></svg><div><small>AYMAN’S</small>Logic<em>Lab</em></div></div>
+<button id="missions">Missions</button><button id="lab">Sandbox</button><button id="guide">Field guide</button><div class="progress"></div></nav></header>
+<main></main><dialog></dialog>
+<script>
+const $=s=>document.querySelector(s), main=$('main'),modal=$('dialog')
+const icon=(d,size=18)=>'<svg aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+d+'"/></svg>'
+const book='M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15'
+const grid='M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'
+const bulb='M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM9 20h6m-5 3h4M12 17v-6L9 8m3 3 3-3'
+;[grid,'M9 3h6m-5 0v7L3 20q0 1 2 1h14q2 0 2-1l-7-10V3M7 15h10',book].forEach((d,i)=>document.querySelectorAll('nav button')[i].insertAdjacentHTML('afterbegin',icon(d)))
+
+// Pixel-art harbour. The light and reflection follow the live output.
+function harbour(lit){
+ const c=$('canvas').getContext('2d')
+ let seed=42
+ const rand=n=>Math.floor((seed=seed*16807%2147483647)/2147483647*n)
+ function box(x,y,w,h,color){c.fillStyle=color;c.fillRect(x,y,w,h)}
+ function disk(x,y,r,color){for(let i=-r;i<=r;i++){let w=Math.round(Math.sqrt(r*r-i*i));box(x-w,y+i,2*w+1,1,color)}}
+ function grad(y,h,colors){let g=c.createLinearGradient(0,y,0,y+h);colors.forEach((v,i)=>g.addColorStop(i/(colors.length-1),v));box(0,y,360,h,g)}
+ grad(0,105,['#101940','#28397a','#7560ad','#fe9e86'])
+ for(let i=0;i<135;i++){let x=rand(360),y=rand(77);box(x,y,1,1,'#dbfffebb');if(i%13===0){box(x-1,y,3,1,'#ffffff88');box(x,y-1,1,3,'#ffffff88')}}
+ for(let i=24;i>10;i--)disk(102,34,i,'#ffd5b606')
+ disk(102,34,11,'#fff0c4');disk(106,30,10,'#364484')
+ for(let i=0;i<28;i++){let x=rand(360),y=53+rand(33);for(let j=0;j<5;j++)box(x+rand(35),y+rand(5),rand(32),1+rand(2),'#ef9eac44')}
+ function ridge(points,color,trees=false){
+ for(let i=2;i<points.length;i+=2){
+ for(let x=points[i-2];x<points[i];x++){
+ let y=Math.round(points[i-1]+(points[i+1]-points[i-1])*(x-points[i-2])/(points[i]-points[i-2]))+rand(3)
+ box(x,y,1,107-y,color)
+ if(trees&&rand(4)==0){let h=rand(17)+5;for(let k=0;k<h;k++){let w=Math.floor(k/5);box(x-w,y-h+k,2*w+1,1,color)}}
+ }}}
+ ridge([0,65,21,75,46,63,87,85,131,68,145,74,172,57,197,76,212,71,251,91,319,61,360,76],'#554886')
+ ridge([0,71,42,85,68,78,117,96,164,81,210,99,290,76,319,84,360,60],'#303467')
+ ridge([0,80,29,88,64,94,84,101,107,105,199,106,278,98,333,87,360,78],'#182651',true)
+ grad(105,39,['#6460a2','#2d4279','#101e41'])
+ for(let i=0;i<330;i++){let x=rand(360),y=105+rand(39);box(x,y,rand(14)+1,1,Math.abs(x-103)<rand(40)?'#ffbcac9c':i%2?'#98baff55':'#0c1d4466')}
+ // Distant harbour and fishing boat
+ for(let i=0;i<22;i++){let x=rand(90);box(x,100-rand(5),2,1,'#ffc688')}
+ box(132,114,24,2,'#0b1833');box(135,116,17,2,'#101732');box(138,109,10,5,'#182448');box(139,110,7,2,'#ffcc8b');box(142,98,1,11,'#0e1c41');box(143,99,5,2,'#ff7768')
+ for(let i=0;i<12;i++)box(135+rand(14),119+rand(9),rand(6),1,'#141e42aa')
+ for(let i=0;i<53;i++)box(203+rand(146),111+rand(29),rand(13),1,lit?'#ffcf8899':'#172848')
+ for(let x=192;x<360;x++){let y= Math.floor(101+Math.max(0,245-x)*.44+Math.sin(x/9)*2+rand(3));box(x,y,1,145-y,'#101a36');box(x,y,1,rand(5)+1,'#29335a')}
+ for(let i=0;i<40;i++)box(209+rand(145),125+rand(20),rand(14),2,'#080f27')
+ // Keeper's house
+ box(281,84,28,18,'#b2a6bd');box(299,84,10,18,'#52496a')
+ for(let i=0;i<10;i++)box(290-i,75+i,11+2*i,2,'#af4858')
+ box(285,90,5,7,'#ffca77');box(293,90,4,12,'#29314f')
+ for(let i=0;i<50;i++){let w=8+Math.floor(i/7);box(268-w,52+i,w*2,1,i%30<15?'#eee1d5':'#e95758');box(268+w-6,52+i,6,1,'#211a4c66');box(268-w,52+i,3,1,'#fff1c949')}
+ for(let y of [58,74,90])box(265,y,5,7,'#252548')
+ box(253,49,30,4,'#101933');box(257,34,22,15,'#122141');box(259,36,18,12,lit?'#fff8ae':'#6491b7')
+ for(let x=254;x<=282;x+=4)box(x,45,1,5,'#0d1633')
+ box(253,45,30,1,'#111a35');box(267,18,2,10,'#142041')
+ for(let i=0;i<10;i++)box(266-i,24+i,4+i*2,1,i<8?'#ed6059':'#142141')
+ box(266,18,4,2,'#ff9a83')
+ if(lit){for(let i=0;i<268;i++){let w=4+Math.floor(i/8);box(267-i,41-w,1,2*w,'rgba(255,232,135,'+(.62-i/440)+')')}
+ for(let i=32;i>0;i--)disk(268,41,i,'#fff7800c');box(260,36,16,9,'#fffde5')}
+ for(let x of [262,273])box(x,35,1,14,'#1b2445')
+ for(let x of [2,15,34,46,343,357]){let h=rand(28)+32;for(let i=0;i<h;i++){let w=Math.floor(i/4)-i%5*.5;w=Math.max(0,Math.floor(w));box(x-w,144-h+i,w*2+1,1,'#080f24')}}
+}
+
+const gates={
+ WIRE:[(a)=>a,'A wire copies the signal from one end to the other.'],
+ NOT:[a=>1-a,'NOT flips a signal. A 0 becomes 1 and a 1 becomes 0.'],
+ AND:[(a,b)=>a&b,'AND gives 1 only when both inputs are 1.'],
+ OR:[(a,b)=>a|b,'OR gives 1 when either input is 1, including when both are 1.'],
+ XOR:[(a,b)=>a^b,'XOR means exclusive OR. It gives 1 when exactly one input is 1.'],
+ NAND:[(a,b)=>1-(a&b),'NAND flips the result of AND. Only two 1s turn it off.'],
+ NOR:[(a,b)=>1-(a|b),'NOR flips the result of OR. It lights up only for two 0s.'],
+ XNOR:[(a,b)=>1-(a^b),'XNOR flips XOR. It gives 1 when the inputs match.']
+}
+// A task records a switch position the learner has actually tried.
+const lessons=[
+ ['Light the beacon','WIRE','The boat needs a light. Switch A sends a signal along the wire to the beacon. There are just two signals here, 0 for off and 1 for on.',
+ [[1,'Turn switch A on.'],[0,'Turn it off and watch the wire.'],[1,'Light the beacon again.']],
+ 'Tap the raised 0 on the left. Follow the moving dots to the lamp.',
+ 'One digit that can be 0 or 1 is called a bit. How many different signals can one bit carry?',['One','Two','Ten'],1,'The two choices are 0 and 1. A wire carries one of them at a time.'],
+ ['After dark','NOT','A gate is a rule that turns incoming signals (inputs) into a result (output). Switch A now means daylight. The light should come on in the dark.',
+ [[1,'Set daylight to 1.'],[0,'Make it dark again.']],'Watch the number at each end of the NOT gate.',
+ 'What happens if you send 0 through two NOT gates in a row?',['It ends at 0','It ends at 1'],0,'The first gate flips 0 to 1. The second flips 1 back to 0.'],
+ ['Two keys','AND','Two keepers must agree before the beacon can shine. A and B are their keys. Each switch is a separate input.',
+ [[2,'Try A alone.'],[3,'Now add B.'],[1,'Leave only B on.']],'A alone means A is 1 and B is 0.',
+ 'Which rule would work for a machine that needs power and a closed lid?',['NOT','AND','Either input alone'],1,'Power alone is insufficient. Both conditions must hold together.'],
+ ['Distress call','OR','Each switch is a call for help from a different boat. The beacon should respond to either boat, even if both call at once.',
+ [[1,'Let B call first.'],[3,'Add a call from A.'],[2,'End the call from B.']],'Keep at least one switch on and see if the light ever goes out.',
+ 'Both boats call. How do AND and OR respond?',['Only OR lights up','Only AND lights up','Both light up'],2,'Both rules accept two 1s. A single 1 is where they disagree.'],
+ ['One at a time','XOR','Only one boat can enter the narrow channel at a time. Show a light when exactly one requests entry.',
+ [[2,'Request entry with A.'],[3,'Try both boats together.'],[1,'Let B go alone.']],'Compare two requests with one request.',
+ 'Which pair makes OR and XOR disagree?',['0 and 0','0 and 1','1 and 1'],2,'OR includes both. XOR excludes that one case.'],
+ ['Missing supplies','NAND','A and B report two supply crates. The warning light must stay on until both crates arrive. Try a gate that reverses AND.',
+ [[1,'Deliver B.'],[3,'Deliver A as well.'],[2,'Take B away.']],'If AND would say 1, NAND says 0.',
+ 'Which circuit copies NAND?',['AND followed by NOT','OR followed by NOT'],0,'NAND is short for NOT AND. The final NOT reverses the answer.'],
+ ['Silent harbour','?','Build a warning for a radio outage. The light must be on only when both radios are off. Pick a gate in the middle, then test all four input pairs.',null,
+ 'OR detects any working radio. Look for the opposite of OR in the field guide.',
+ 'If just one radio comes back, what should happen?',['The warning stays on','The warning goes off'],1,'NOR detects that neither signal is on. One working radio clears the warning.','NOR'],
+ ['Matching codes','?','Two keepers send one bit each. Choose a gate that lights the beacon when their bits match, including two zeros.',null,
+ 'XOR detects different bits. Reverse that rule.',
+ 'Can a lit match indicator tell you which bit both keepers sent?',['Yes, both sent 1','No, either matching pair works'],1,'00 and 11 both give the same output. A match alone cannot distinguish them.','XNOR'],
+ ['Add two bits','??','Add A and B. The top lamp counts ones. The bottom lamp counts twos, called the carry. For 1 + 1 you need 0 ones and 1 two. Choose a gate for each lamp.',null,
+ 'Exactly one input gives a single one. Both inputs give a two. Try XOR for ones and AND for twos.',
+ 'Read the carry first, then the ones. What does binary 10 mean?',['Ten','One','Two'],2,'One two plus zero ones makes two. You built a half adder, the first step towards a computer that adds larger numbers.','XOR','AND']
+]
+const sandbox=['Experiment freely','?','Pick a gate and try different inputs. A truth table lists every possible input and its output. The highlighted row follows your switches.']
+const all=Object.keys(gates).slice(2)
+let saved={}
+try{saved=JSON.parse(localStorage.getItem('logic-v1'))||{}}catch{}
+let index,level,a,b,parts,step,passed,note,quiz,won
+function start(n){
+ index=n;level=lessons[n]||sandbox;a=b=step=0;passed=quiz=won=false;note=''
+ parts=level[1]=='??'?['OR','OR']:level[1]=='?'?[n<0?'AND':'OR']:[level[1]]
+ modal.close();render();window.scrollTo(0,0)
+}
+function toggle(i){
+ if(i===0)a^=1;else b^=1
+ if(level[3]?.[step]?.[0]===code())step++
+ if(!quiz)note=''
+ render()
+}
+function code(){return single()?a:a*2+b}
+function single(){return ['WIRE','NOT'].includes(parts[0])}
+function output(k,j){return gates[parts[j]][0](single()?k:k>>1,k&1)}
+function test(){
+ for(let k=0;k<4;k++)for(let j=0;j<parts.length;j++){
+ const target=gates[level[9+j]][0](k>>1,k&1)
+ if(output(k,j)!==target){
+ a=k>>1;b=k&1
+ note='Try this case. A = '+a+', B = '+b+'. The '+nameOf(j)+' should be '+target+', but '+parts[j]+' gives '+(1-target)+'.'
+ render();return
+ }}
+ passed=true;note='All four input pairs passed.';render()
+}
+function nameOf(j){return parts.length===1?'beacon':j?'twos lamp':'ones lamp'}
+function pick(j,v){
+ parts[j]=v;passed=quiz=won=false;note='';if(single())b=0;render()
+}
+function answer(i){
+ won=i===level[7]
+ note=won?level[8]:'Think it through. '+(index===8?'The left digit counts groups of two.':index===0?'Count off and on as separate choices.':gates[level[9]||parts[0]][1])+' Try again.'
+ if(won){saved[index]=true;try{localStorage.setItem('logic-v1',JSON.stringify(saved))}catch{}}
+ render()
+}
+
+function table(){
+ return '<table><thead><tr><th>A</th>'+(single()?'':'<th>B</th>')+(parts.length>1?'<th>Ones</th><th>Twos</th>':'<th>Out</th>')+'</tr></thead><tbody>'+
+ Array.from({length:single()?2:4},(_,k)=>'<tr class="'+(code()===k?'current':'')+'"><td>'+k.toString(2).padStart(single()?1:2,'0').split('').join('</td><td>')+'</td>'+parts.map((_,j)=>'<td>'+output(k,j)+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+}
+function lesson(){
+ if(index<0)return '<h2>Truth table</h2><p>'+level[2]+'</p>'+table()+'<p>'+gates[parts[0]][1]+'</p><button onclick="openMap()">Explore missions</button>'
+ if(quiz)return '<div class="tag">'+(won?'✓ Mission complete':'Quick check')+'</div><h2>'+level[5]+'</h2>'+(won?'':'<div class="answers">'+level[6].map((v,i)=>'<button onclick="answer('+i+')">'+v+'</button>').join('')+'</div>')+'<p role="status" class="'+(won?'good':'notice')+'">'+note+'</p>'+(won?'<button class="action bottom" onclick="'+(index===8?'openMap()':'start('+(index+1)+')')+'">'+(index===8?'Review missions':'Next mission →')+'</button>':'<button class="plain bottom" onclick="quiz=false;note=\'\';render()">← Back to experiment</button>')
+ let tasks=level[3],ready=tasks?step===tasks.length:passed
+ return '<h2 class="row"><em>'+icon('M21 12a9 9 0 1 1-9-9m5 9a5 5 0 1 1-5-5m0 5L22 2m-5 1v4h4',23)+'</em>Your mission</h2><p>'+level[2]+'</p><hr>'+
+ (tasks?'<div><div class="line label">Try it <em>'+step+' / '+tasks.length+'</em></div>'+tasks.map((t,i)=>'<div class="step '+(step>i?'done':'')+'"><span class="num">'+(step>i?'✓':i+1)+'</span>'+t[1]+'</div>').join('')+'</div>':table())+
+ '<details id="hint"><summary>Need a hint?</summary><p>'+level[4]+'</p></details>'+
+ (note?'<p role="status" class="'+(passed?'good':'notice')+'">'+note+'</p>':'')+
+ (ready?'<button class="action bottom" onclick="quiz=true;note=\'\';render()">Quick check →</button>':tasks?'<div class="tiny bottom">Complete the steps to unlock a quick check.</div>':'<button class="action bottom" onclick="test()">Test all inputs →</button>')
+}
+function render(){
+ const free=index<0,double=parts.length>1,lit=output(code(),0)
+ let focus=document.activeElement.id,open=$('#hint')?.open,scroll=window.scrollY
+ $('#missions').className=free?'':'active';$('#lab').className=free?'active':''
+ $('.progress').innerHTML='<em>'+icon('M8 3h8v6q0 5-4 5t-4-5zM8 5H4q0 6 4 6m8-6h4q0 6-4 6m-4 3v6m-4 0h8')+'</em> '+Object.keys(saved).length+' / 9 complete'
+ main.innerHTML=`<div class="line title"><div><div class="tag">${free?'Sandbox':'Mission 0'+(index+1)+' &nbsp; / &nbsp; '+(index<2?'First signals':index<6?'Logic gates':'Circuit design')}</div><h1>${level[0]}</h1></div><button class="map" onclick="openMap()">${icon(grid)} <span>All </span>missions</button></div>
+ <div class="layout"><section class="panel"><div class="scene"><canvas width="360" height="144" aria-label="Lighthouse at night"></canvas><div class="badge ${lit?'lit':''}">${double?'ONES':'BEACON'} ${lit?'ON':'OFF'}</div></div>
+ <div class="board"><div class="line"><span class="label">Circuit board</span><button class="plain" onclick="start(index)">${icon('M3 4v6h6M3 10a9 9 0 1 1 1 7',16)} Reset</button></div>
+ <div class="circuit"><svg class="wires" aria-hidden="true"></svg>
+ <div class="column">${(single()?[a]:[a,b]).map((v,i)=>`<button id="s${i}" class="switch unit ${v?'on':''}" aria-pressed="${!!v}" onclick="toggle(${i})">${single()?'Switch ':''}${i?'B':'A'}<span class="toggle"><b>${v}</b></span><span class="label">${v?'ON':'OFF'}</span></button>`).join('')}</div>
+ <div class="column">${parts.map((p,j)=>level[1].includes('?')?`<select class="gate unit" id="g${j}" aria-label="Gate for ${nameOf(j)}" onchange="pick(${j},this.value)">${(free?Object.keys(gates):all).map(v=>'<option '+(v===p?'selected':'')+'>'+v+'</option>').join('')}</select>`:p==='WIRE'?'':`<div class="unit gate">${p}</div>`).join('')}</div>
+ <div class="column">${parts.map((_,j)=>`<div class="unit lamp ${output(code(),j)?'on':''}">${double?(j?'Twos':'Ones'):'Beacon'}${icon(bulb,39)}${output(code(),j)?'1 · ON':'0 · OFF'}</div>`).join('')}</div></div></div>
+ <div class="foot" aria-live="polite"><em>${icon('M2 12h5l3-8 4 16 3-8h5')}</em> &nbsp;${double?a+' + '+b+' = '+(a+b)+' &nbsp; · &nbsp; Binary '+output(code(),1)+lit:parts[0]==='WIRE'?'Signal '+a+' &nbsp; → &nbsp; Beacon '+(lit?'on':'off'):gates[parts[0]][1]}</div></section>
+ <section class="panel lesson">${lesson()}</section></div>`
+ if(open&&$('#hint'))$('#hint').open=true
+ harbour(lit);draw()
+ if(focus)document.getElementById(focus)?.focus({preventScroll:true})
+ window.scrollTo(0,scroll)
+}
+function draw(){
+ let svg=$('.wires'),rect=svg.getBoundingClientRect(),s=''
+ const pos=e=>{let r=e.getBoundingClientRect();return [r.left+r.width/2-rect.left,r.top+r.height/2-rect.top]}
+ function jitter(to){return to.id==="g0"?-5:5}
+ function wire(from,to,v,offset=0){
+ let [x,y]=pos(from),[u,w]=pos(to),m=(x+u)/2+offset; if(offset){w+=Math.sign(offset)*10;if(parts.length===2){m+=jitter(to);y+=jitter(to)}}
+ let path='M'+x+' '+y+'H'+m+'V'+w+'H'+u
+ s+='<path class="wire '+(v?'hot':'')+'" d="'+path+'"/>'+(v?'<path class="wire pulse" d="'+path+'"/>':'')
+ }
+ document.querySelectorAll('.lamp').forEach((lamp,j)=>{
+ let gate=document.querySelectorAll('.gate')[j]
+ document.querySelectorAll('.switch').forEach((e,i)=>wire(e,gate||lamp,i?b:a,single()?0:(i?1:-1)*12))
+ if(gate)wire(gate,lamp,output(code(),j))
+ });svg.innerHTML=s
+}
+function show(title,body){
+ modal.innerHTML='<div class="line"><h2>'+title+'</h2><button aria-label="Close" onclick="modal.close()">×</button></div>'+body
+ modal.showModal()
+}
+function openMap(){
+ show('All missions',lessons.map((l,i)=>'<button class="item '+(i===index?'active':'')+'" onclick="start('+i+')"><em>0'+(i+1)+'</em>'+l[0]+(saved[i]?' ✓':'')+'</button>').join(''))
+}
+$('#guide').onclick=()=>show('Field guide','<p>A bit is a single 0 or 1. Switches send bits into a circuit. A gate applies a rule to these inputs. The result is its output.</p>'+Object.entries(gates).map(([k,v])=>'<hr><p><em>'+k+'</em> &nbsp; '+v[1]+'</p>').join('')+'<hr><p>Binary numbers use places worth 1, 2, 4, 8 and so on, starting on the right. For example, 101 means 4 + 0 + 1 = 5.</p>')
+$('#missions').onclick=()=>index<0?start(0):openMap()
+$('#lab').onclick=()=>start(-1)
+window.onresize=draw
+start(0)
+</script></html>
